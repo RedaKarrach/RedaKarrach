@@ -1,155 +1,65 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img alt="Mohamed Reda Karrach, cybersecurity engineering student. I build labs, then I detect what I attack." src="assets/banner-dark.svg" width="100%">
-</picture>
+<p align="center">
+  <img src="assets/hero.svg" width="100%" alt="Mohamed Reda Karrach. Detection engineering, cloud security, pentesting. A terminal on the left: whoami prints reda; I build open-source tools; what I do: pentest web apps and cloud setups, write and test detection rules, automate incident response. On the right a dotted globe with arcs from Casablanca to cities around the world.">
+</p>
 
-<div align="center">
+<p align="center">
+  <a href="https://redakarrach.github.io"><img src="https://img.shields.io/badge/portfolio-redakarrach.github.io-4a1a23?style=flat-square&labelColor=2a0f14&logo=githubpages&logoColor=d8bb8b" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/reda-karrach-a2a52730b"><img src="https://img.shields.io/badge/linkedin-Reda%20Karrach-4a1a23?style=flat-square&labelColor=2a0f14&logo=linkedin&logoColor=d8bb8b" alt="LinkedIn"></a>
+  <a href="mailto:redanb136@gmail.com"><img src="https://img.shields.io/badge/email-redanb136%40gmail.com-4a1a23?style=flat-square&labelColor=2a0f14&logo=gmail&logoColor=d8bb8b" alt="Email"></a>
+</p>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Georgia&size=22&duration=3200&pause=1200&color=B34552&center=true&vCenter=true&width=760&lines=Cybersecurity+engineering+student+at+EMSI+Casablanca;SOC+%C2%B7+detection+engineering+%C2%B7+incident+response;Developer+first%2C+defender+by+choice;Open+to+a+PFE+internship+from+early+2027)](https://git.io/typing-svg)
+<p align="center">
+  <img src="assets/terminal.svg" width="100%" alt="Terminal session on a loop: a neofetch-style profile, a replay of the SOC lab chain where an Atomic Red Team cron persistence test (T1053.003) raises a Wazuh alert, fires a Shuffle playbook and opens TheHive case #3, a loot scan of a planted demo home folder graded F, and contact details.">
+</p>
 
-<a href="https://redakarrach.github.io"><img src="https://img.shields.io/badge/Portfolio-redakarrach.github.io-5e1f2b?style=flat-square" /></a>
-<a href="https://www.linkedin.com/in/reda-karrach-a2a52730b"><img src="https://img.shields.io/badge/LinkedIn-Reda%20Karrach-5e1f2b?style=flat-square&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:redanb136@gmail.com"><img src="https://img.shields.io/badge/Email-redanb136%40gmail.com-5e1f2b?style=flat-square&logo=gmail&logoColor=white" /></a>
-<img src="https://img.shields.io/badge/Casablanca%2C%20Morocco-1a1012?style=flat-square" />
+I'm a 5th-year cybersecurity and network engineering student at EMSI Casablanca. I came to security from web development, so I learn an attack by building something around it: a tool that finds the exposure, a rule that catches it, or a lab that proves the whole chain works.
 
-</div>
-
----
-
-## About
-
-I am a **5th-year cybersecurity and network infrastructure engineering student at EMSI Casablanca**. I started as a developer (C, C++, Java, Django, PHP), which is why, when I study an attack, I end up building the thing that detects it.
-
-- SOC engineering: Wazuh, TheHive, Cortex, Shuffle, end-to-end response playbooks
-- Detection engineering: Sigma rules, MITRE ATT&CK mapping, tested and version-controlled like code
-- Incident response: CloudTrail forensics, timeline reconstruction, containment that does not make things worse
-- Offensive work in the lab only: OWASP Top 10, Burp Suite, Atomic Red Team, network attacks against my own machines
-- Full-stack builder: Python, Django, JavaScript, React, C, C++, Java
-
-**Looking for a PFE internship from early 2027**, 4 to 6 months, in SOC, detection engineering or incident response. Casablanca or remote.
-
----
-
-## Stack
-
-**Defend**
-
-<img src="https://skillicons.dev/icons?i=linux,bash,docker,grafana,prometheus,sklearn,aws" />
-
-Wazuh · Shuffle · TheHive · Cortex · MITRE ATT&CK · Atomic Red Team · Sigma · Scapy · Wireshark · Zabbix
-
-**Attack (lab only)**
-
-<img src="https://skillicons.dev/icons?i=kali,postman" />
-
-Kali Linux · Burp Suite · Nmap · Hydra · OWASP Top 10
-
-**Build**
-
-<img src="https://skillicons.dev/icons?i=py,django,js,react,c,cpp,java" />
-
-**Run**
-
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite,git,github,githubactions,vscode,latex" />
-
-Linux · TCP/IP · GNS3 · Docker
-
-**Studying now:** digital forensics, cloud security, GRC (ISO 27001, NIST CSF), cryptanalysis
-
----
+I'm looking for a **4 to 6 month PFE internship from early 2027** in penetration testing, cloud security or DevSecOps, in Casablanca or remote.
 
 ## Tools
 
-Small, open-source command-line tools. Each one answers one question, is read-only unless told otherwise, and ships with tests and a walkthrough page.
+Small command-line tools. Each one answers a single question, is read-only unless told otherwise, and ships with tests and a walkthrough.
 
-### loot — what would an infostealer take from your laptop?
-https://github.com/RedaKarrach/loot · walkthrough: https://redakarrach.github.io/loot/
+<p align="center">
+  <a href="https://github.com/RedaKarrach/loot"><img src="assets/card-loot.svg" width="32%" alt="loot: what would an infostealer take from your laptop? Graded, masked, one fix per finding."></a>
+  <a href="https://github.com/RedaKarrach/keyleak"><img src="assets/card-keyleak.svg" width="32%" alt="keyleak: leaked AWS key incident response from CloudTrail, including every user and key the attacker created."></a>
+  <a href="https://github.com/RedaKarrach/detforge"><img src="assets/card-detforge.svg" width="32%" alt="detforge: Sigma rules tested on true-positive, near-miss and baseline events in CI, converted to Splunk and Elastic."></a>
+</p>
 
-Infostealers copy credentials from a known list of places on developer machines. loot walks the same list, read-only, and shows what a stealer would get, what each item unlocks, and a one-line fix. Grade it, fix things, run it again.
-- Cloud keys, SSH keys (with or without a passphrase), Git and GitHub CLI tokens, registry tokens, Docker and kube configs, shell history, project `.env` files, browser and wallet data (noticed, never opened)
-- Secrets are masked before they are stored; the tests assert none ever appears in the output
-- Python, click, rich. No network. Tests on Linux, macOS and Windows
+Walkthroughs: [loot](https://redakarrach.github.io/loot/) · [keyleak](https://redakarrach.github.io/keyleak/)
 
-### keyleak — AWS leaked-key incident response
-https://github.com/RedaKarrach/keyleak · docs: https://redakarrach.github.io/keyleak/
+## Labs and projects
 
-Your AWS key ended up on GitHub. keyleak reads your own CloudTrail logs and answers "what did the attacker do, and what is still running", in one command, without ever touching the stolen key.
-- Timeline of the attacker's actions across every region, flagged by category (persistence, cryptomining, SES and Bedrock abuse, discovery)
-- **The pivot:** automatically investigates every user and key the attacker created, because deleting the leaked key is not enough
-- Read-only by default; one `--confirm` command to deactivate the key; HTML report with a ready-to-send AWS Support message
-- Python, boto3, click, rich. Tests run with botocore Stubber, no AWS account needed
+**[SkyLoop](https://github.com/RedaKarrach/skyloop)** · *in progress* · a purple-team project on AWS with a teammate. We deploy our own SaaS app, [PacketNest](https://github.com/RedaKarrach/packetnest), attack it, and detect and respond with Wazuh and automated playbooks. On top sits an AI layer: three agents triage and correlate each alert and draft the case (advisory only, people and rule-based automation take every real action), and an orchestrator replays an allowlist of our own attack techniques against our own account.
 
-### detforge — unit tests and CI for Sigma detection rules
-https://github.com/RedaKarrach/detforge
+**redbench** · an AI red-team test bench for LLMs, built with a teammate. It runs prompt-injection and jailbreak attacks against local models (llama3.2:3b and qwen2.5:7b on Ollama) and compares an undefended baseline, a prompt-only defense and a layered defense, with a per-layer ablation, adaptive attacks and a dashboard to review each case.
 
-Detection rules treated like code.
-- Lint, true-positive / true-negative / baseline tests in SQLite
-- Conversion to Splunk and Elastic queries
-- MITRE ATT&CK coverage report
+**[Distributed SOC lab](https://github.com/RedaKarrach/distributed-soc-lab)** · Wazuh, Shuffle, Cortex and TheHive across two machines. An Atomic Red Team cron persistence test goes all the way from the endpoint to a classified TheHive case without anyone touching it.
 
----
+**[ReconTool](https://github.com/RedaKarrach/NetworkReconnaissanceTool)** · real-time network intrusion detection. Python agents catch port sweeps, SYN floods and ARP spoofing, with a live React dashboard and ATT&CK mapping.
 
-## Projects
+**[URLPhishingDetector](https://github.com/RedaKarrach/URLPhishingDetector)** · explainable phishing URL and `.eml` triage: a decision tree plus analyst rules for typosquatting, homoglyphs and brand abuse, fully offline.
 
-### Distributed SOC lab
-https://github.com/RedaKarrach/distributed-soc-lab
-
-A working security operations centre on two machines.
-- Wazuh watches the endpoints, Shuffle runs the response playbook
-- Cortex enriches each alert with threat intelligence, TheHive opens the incident case
-- Validated end to end with Atomic Red Team attacks, from the simulated intrusion to the classified case
-
-### ReconTool — real-time network intrusion detection
-https://github.com/RedaKarrach/NetworkReconnaissanceTool
-
-- Python agents on each machine spot port sweeps, SYN floods and ARP spoofing, and block the source
-- Alerts stream to a live React SOC dashboard with a risk score per host
-- MITRE ATT&CK mapping and PDF reports
-
-### URLPhishingDetector — explainable phishing URL triage
-https://github.com/RedaKarrach/URLPhishingDetector
-
-- Decision tree (scikit-learn) plus analyst rules: typosquatting, homoglyphs, brand abuse
-- `.eml` triage with explainable verdicts, fully offline
-- Try it in the browser
-
-### ChainShop Nexus — trustless e-commerce on Ethereum
-https://github.com/RedaKarrach/chainshop-nexus
-
-- Solidity escrow contracts with Hardhat tests
-- Express API, ethers.js indexer, Next.js 14 front end
+**[ChainShop Nexus](https://github.com/RedaKarrach/chainshop-nexus)** · Solidity escrow contracts with Hardhat tests, an Express API and a Next.js front end.
 
 Also: a web penetration test with documented SQLi and XSS findings, and the SOC team of **Exercice KASBAH** (EMSI × CyberSup), a three-day ransomware crisis simulation.
 
----
+<p align="center">
+  <img src="assets/attack-coverage.svg" width="100%" alt="MITRE ATT&CK coverage of my detections: 18 techniques. detforge Sigma rules cover T1059.001, T1569.002, T1053.005, T1547.001, T1548.002, T1070.001, T1218.010, T1003.001, T1069.002, T1087.002, T1021.002 and T1490. The SOC lab validated T1053.003, T1543.002 and T1003. ReconTool detects T1046, T1557 and T1498.">
+</p>
 
 ## Experience
 
-**Application security intern**
-- Built a deliberately vulnerable Django REST application, then broke it and fixed it
-- OWASP findings reproduced with Burp Suite (SQL injection, XSS, broken access control), with proofs of concept
-- Remediation shipped: parameterised queries, RBAC, output escaping, Content Security Policy
-- CVE monitoring on Django and first steps in DevSecOps
-- A short geomatics mission on the side (QGIS, PyQGIS, PostGIS)
+**Application security intern** · built a deliberately vulnerable Django REST application, then broke it and fixed it. Reproduced SQL injection, XSS and broken access control in Burp Suite with proofs of concept, and shipped the fixes: parameterised queries, RBAC, output escaping and a Content Security Policy. Also CVE monitoring on Django and first steps in DevSecOps.
 
----
+## Stack
 
-## Stats
-
-<div align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=RedaKarrach&show_icons=true&theme=dark&hide_border=true&bg_color=1a1012&title_color=d98a90&icon_color=b34552&text_color=d8cfd0" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RedaKarrach&layout=compact&theme=dark&hide_border=true&bg_color=1a1012&title_color=d98a90&text_color=d8cfd0&langs_count=8" />
-</div>
-
----
-
-## Contributing
-
-Issues and pull requests are welcome on every repository above, especially:
-
-- Bug reports with a way to reproduce
-- New detection ideas for keyleak and detforge
-- Documentation that makes a tool easier to use when someone is panicking
+**Offense** · Burp Suite, Nmap, Hydra, Kali Linux, OWASP Top 10, bug bounty on YesWeHack<br>
+**Cloud** · AWS (IAM, CloudTrail), Oracle Cloud, Docker, GitHub Actions<br>
+**AI security** · LLM red teaming (prompt injection, jailbreaks), Ollama, multi-agent alert triage with the Claude API<br>
+**Defense** · Wazuh, Shuffle, TheHive, Cortex, Sigma, MITRE ATT&CK, Atomic Red Team, Wireshark, Zabbix<br>
+**Code** · Python, Django, TypeScript, JavaScript, React, Next.js, Node, C, C++, Java, Solidity<br>
+**Network** · TCP/IP, GNS3, Linux<br>
+**Studying now** · digital forensics, cloud security, GRC (ISO 27001, NIST CSF), cryptanalysis
 
 <sub>Every offensive tool in these repositories is built and used in isolated lab networks only.</sub>
