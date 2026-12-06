@@ -26,21 +26,57 @@ Small command-line tools. Each one answers a single question, is read-only unles
   <a href="https://github.com/RedaKarrach/detforge"><img src="assets/card-detforge.svg" width="32%" alt="detforge: Sigma rules tested on true-positive, near-miss and baseline events in CI, converted to Splunk and Elastic."></a>
 </p>
 
-Walkthroughs: [loot](https://redakarrach.github.io/loot/) · [keyleak](https://redakarrach.github.io/keyleak/)
+**Cloud incident response**
 
-## Labs and projects
+| Tool | The question it answers | Built with | Try it |
+|---|---|---|---|
+| **[keyleak](https://github.com/RedaKarrach/keyleak)** | My AWS key leaked on GitHub: what did the attacker do, and what is still running and billing? Follows every user and key the attacker created. | Python, AWS CloudTrail | [walkthrough](https://redakarrach.github.io/keyleak/) |
+| **[TrailHound](https://github.com/RedaKarrach/trailhound)** | From one leaked key ID to the full blast radius: timeline, attack graph, ATT&CK-mapped findings and a revoke list, in one HTML report (plus STIX 2.1). | Python, DuckDB, Sigma, boto3 | [live demo](https://redakarrach.github.io/trailhound/) |
 
-**[SkyLoop](https://github.com/RedaKarrach/skyloop)** · *in progress* · a purple-team project on AWS with a teammate. We deploy our own SaaS app, [PacketNest](https://github.com/RedaKarrach/packetnest), attack it, and detect and respond with Wazuh and automated playbooks. On top sits an AI layer: three agents triage and correlate each alert and draft the case (advisory only, people and rule-based automation take every real action), and an orchestrator replays an allowlist of our own attack techniques against our own account.
+**Detection engineering**
 
-**redbench** · an AI red-team test bench for LLMs, built with a teammate. It runs prompt-injection and jailbreak attacks against local models (llama3.2:3b and qwen2.5:7b on Ollama) and compares an undefended baseline, a prompt-only defense and a layered defense, with a per-layer ablation, adaptive attacks and a dashboard to review each case.
+| Tool | The question it answers | Built with | Try it |
+|---|---|---|---|
+| **[DetForge](https://github.com/RedaKarrach/detforge)** | Does my Sigma rule still fire on its attack, and did my last edit make it match benign traffic? Unit tests and CI for detection rules, converted to Splunk and Elastic. | Python, pySigma, SQLite, GitHub Actions | [rule lab](https://redakarrach.github.io/detforge/) |
 
-**[Distributed SOC lab](https://github.com/RedaKarrach/distributed-soc-lab)** · Wazuh, Shuffle, Cortex and TheHive across two machines. An Atomic Red Team cron persistence test goes all the way from the endpoint to a classified TheHive case without anyone touching it.
+**AI agent security**
 
-**[ReconTool](https://github.com/RedaKarrach/NetworkReconnaissanceTool)** · real-time network intrusion detection. Python agents catch port sweeps, SYN floods and ARP spoofing, with a live React dashboard and ATT&CK mapping.
+| Tool | The question it answers | Built with | Try it |
+|---|---|---|---|
+| **[mcpot](https://github.com/RedaKarrach/mcpot)** | Who is attacking MCP servers, and are mine vulnerable to the same thing? A honeypot whose catches become reviewed rules, and an auditor that runs them on your servers and client configs (SARIF for CI). | Python, MCP, MITRE ATLAS | [walkthrough](https://redakarrach.github.io/mcpot/) |
+| **[taintline](https://github.com/RedaKarrach/taintline)** | My AI agent read a page that was lying to it: what did it do, and what secrets left? Taint tracking over agent traces, plus a runtime guard that blocks the call. | Python | [walkthrough](https://redakarrach.github.io/taintline/) |
 
-**[URLPhishingDetector](https://github.com/RedaKarrach/URLPhishingDetector)** · explainable phishing URL and `.eml` triage: a decision tree plus analyst rules for typosquatting, homoglyphs and brand abuse, fully offline.
+**Endpoint and recon**
 
-**[ChainShop Nexus](https://github.com/RedaKarrach/chainshop-nexus)** · Solidity escrow contracts with Hardhat tests, an Express API and a Next.js front end.
+| Tool | The question it answers | Built with | Try it |
+|---|---|---|---|
+| **[loot](https://github.com/RedaKarrach/loot)** | What would an infostealer take from my laptop? Checks the same places a stealer does, grades the result, one fix per finding. | Python | [walkthrough](https://redakarrach.github.io/loot/) |
+| **[footprint](https://github.com/RedaKarrach/footprint)** | What can a stranger find out from a name, a phone number, a domain or a company? Passive OSINT on one screen, with sources and confidence. | Python | [walkthrough](https://redakarrach.github.io/footprint/) |
+
+## Projects and labs
+
+**AI security**
+
+| Project | What it is | Built with |
+|---|---|---|
+| **[RedBench](https://github.com/RedaKarrach/redbench)** | Can your chatbot be talked into paying an invoice? 56 prompt-injection, data-leak and excessive-agency attacks against a fake banking assistant on local models, with and without layered defenses, a per-layer ablation and adaptive attacks. Built with a teammate. [Walkthrough](https://redakarrach.github.io/redbench/) | Python, Ollama, Streamlit, OWASP LLM Top 10 |
+| **[soc-llm-bench](https://github.com/RedaKarrach/soc-llm-bench)** | Which small open LLM can a SOC host itself, and for which job? Benchmarks alert triage, ATT&CK mapping, IOC extraction and CVE hallucination, then recommends the smallest model that passes the SOC's policy. | Python, Hugging Face, Ollama |
+
+**SOC and detection**
+
+| Project | What it is | Built with |
+|---|---|---|
+| **[Distributed SOC lab](https://github.com/RedaKarrach/distributed-soc-lab)** | A two-host SOC where an Atomic Red Team cron persistence test goes from the endpoint to a classified TheHive case without anyone touching it. | Wazuh, Shuffle, TheHive, Cortex, Atomic Red Team |
+| **[ReconTool](https://github.com/RedaKarrach/NetworkReconnaissanceTool)** | Real-time network intrusion detection: Scapy agents catch port sweeps, SYN floods and ARP spoofing, mapped to ATT&CK and streamed to a live dashboard. | Python, Scapy, Django Channels, React |
+| **[URLPhishingDetector](https://github.com/RedaKarrach/URLPhishingDetector)** | Explainable phishing URL and `.eml` triage: a decision tree trained on 88,647 URLs plus analyst rules for typosquatting, homoglyphs and brand abuse. [Live demo](https://redakarrach.github.io/URLPhishingDetector/) | Python, scikit-learn |
+| **[flowmap](https://github.com/RedaKarrach/AI-For-Packet-Classification)** | Sorts network connections without being told which are attacks (PCA + K-Means on UNSW-NB15), then shows honestly where that breaks: 89% sorted right, but 3 real alerts out of 100 on a realistic network. [Live demo](https://redakarrach.github.io/AI-For-Packet-Classification/) | Python, scikit-learn |
+
+**Cloud purple team** · *in progress*
+
+| Project | What it is | Built with |
+|---|---|---|
+| **[SkyLoop](https://github.com/RedaKarrach/skyloop)** | Purple-team project on AWS with a teammate: we deploy our own SaaS, attack it, and detect and respond with Wazuh and playbooks. Three AI agents triage and correlate each alert (advisory only), and an orchestrator replays an allowlist of our own techniques. | AWS, Wazuh, Claude API |
+| **[PacketNest](https://github.com/RedaKarrach/packetnest)** | The target app for SkyLoop: a small multi-tenant SaaS for PCAP analysis, with per-organisation isolation, deployed on AWS. | Django, Scapy, AWS, Docker |
 
 Also: a web penetration test with documented SQLi and XSS findings, and the SOC team of **Exercice KASBAH** (EMSI × CyberSup), a three-day ransomware crisis simulation.
 
@@ -56,7 +92,7 @@ Also: a web penetration test with documented SQLi and XSS findings, and the SOC 
 
 **Offense** · Burp Suite, Nmap, Hydra, Kali Linux, OWASP Top 10, bug bounty on YesWeHack<br>
 **Cloud** · AWS (IAM, CloudTrail), Oracle Cloud, Docker, GitHub Actions<br>
-**AI security** · LLM red teaming (prompt injection, jailbreaks), Ollama, multi-agent alert triage with the Claude API<br>
+**AI security** · LLM red teaming (prompt injection, jailbreaks), MCP security, Ollama, multi-agent alert triage with the Claude API<br>
 **Defense** · Wazuh, Shuffle, TheHive, Cortex, Sigma, MITRE ATT&CK, Atomic Red Team, Wireshark, Zabbix<br>
 **Code** · Python, Django, TypeScript, JavaScript, React, Next.js, Node, C, C++, Java, Solidity<br>
 **Network** · TCP/IP, GNS3, Linux<br>
