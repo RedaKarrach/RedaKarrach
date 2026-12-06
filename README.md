@@ -31,20 +31,20 @@ Small command-line tools. Each one answers a single question, is read-only unles
 | Tool | The question it answers | Built with | Try it |
 |---|---|---|---|
 | **[keyleak](https://github.com/RedaKarrach/keyleak)** | My AWS key leaked on GitHub: what did the attacker do, and what is still running and billing? Follows every user and key the attacker created. | Python, AWS CloudTrail | [walkthrough](https://redakarrach.github.io/keyleak/) |
-| **[TrailHound](https://github.com/RedaKarrach/trailhound)** | From one leaked key ID to the full blast radius: timeline, attack graph, ATT&CK-mapped findings and a revoke list, in one HTML report (plus STIX 2.1). | Python, DuckDB, Sigma, boto3 | [live demo](https://redakarrach.github.io/trailhound/) |
+| **[TrailHound](https://github.com/RedaKarrach/trailhound)** | From one leaked key ID to the full blast radius: timeline, attack graph, ATT&CK-mapped findings and a revoke list, in one HTML report (plus STIX 2.1). | Python, DuckDB, Sigma, boto3 | [live demo](https://redakarrach.github.io/trailhound/)<br><a href="https://github.com/marketplace/actions/trailhound-cloudtrail-investigation"><img src="https://img.shields.io/badge/marketplace-GitHub%20Action-4a1a23?style=flat-square&labelColor=2a0f14&logo=githubactions&logoColor=d8bb8b" alt="TrailHound on the GitHub Marketplace"></a> |
 
 **Detection engineering**
 
 | Tool | The question it answers | Built with | Try it |
 |---|---|---|---|
-| **[DetForge](https://github.com/RedaKarrach/detforge)** | Does my Sigma rule still fire on its attack, and did my last edit make it match benign traffic? Unit tests and CI for detection rules, converted to Splunk and Elastic. | Python, pySigma, SQLite, GitHub Actions | [rule lab](https://redakarrach.github.io/detforge/) |
+| **[DetForge](https://github.com/RedaKarrach/detforge)** | Does my Sigma rule still fire on its attack, and did my last edit make it match benign traffic? Unit tests and CI for detection rules, converted to Splunk and Elastic. | Python, pySigma, SQLite, GitHub Actions | [rule lab](https://redakarrach.github.io/detforge/)<br><a href="https://github.com/marketplace/actions/detforge-sigma-rule-tests"><img src="https://img.shields.io/badge/marketplace-GitHub%20Action-4a1a23?style=flat-square&labelColor=2a0f14&logo=githubactions&logoColor=d8bb8b" alt="DetForge on the GitHub Marketplace"></a> |
 
 **AI agent security**
 
 | Tool | The question it answers | Built with | Try it |
 |---|---|---|---|
 | **[mcpot](https://github.com/RedaKarrach/mcpot)** | Who is attacking MCP servers, and are mine vulnerable to the same thing? A honeypot whose catches become reviewed rules, and an auditor that runs them on your servers and client configs (SARIF for CI). | Python, MCP, MITRE ATLAS | [walkthrough](https://redakarrach.github.io/mcpot/)<br><a href="https://github.com/marketplace/actions/mcpot-mcp-config-audit"><img src="https://img.shields.io/badge/marketplace-GitHub%20Action-4a1a23?style=flat-square&labelColor=2a0f14&logo=githubactions&logoColor=d8bb8b" alt="mcpot on the GitHub Marketplace"></a> |
-| **[taintline](https://github.com/RedaKarrach/taintline)** | My AI agent read a page that was lying to it: what did it do, and what secrets left? Taint tracking over agent traces, plus a runtime guard that blocks the call. | Python | [walkthrough](https://redakarrach.github.io/taintline/) |
+| **[taintline](https://github.com/RedaKarrach/taintline)** | My AI agent read a page that was lying to it: what did it do, and what secrets left? Taint tracking over agent traces, plus a runtime guard that blocks the call. | Python | [walkthrough](https://redakarrach.github.io/taintline/)<br><a href="https://github.com/marketplace/actions/taintline-ai-agent-trace-audit"><img src="https://img.shields.io/badge/marketplace-GitHub%20Action-4a1a23?style=flat-square&labelColor=2a0f14&logo=githubactions&logoColor=d8bb8b" alt="taintline on the GitHub Marketplace"></a> |
 
 **Endpoint and recon**
 
