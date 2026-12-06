@@ -43,7 +43,7 @@ Small command-line tools. Each one answers a single question, is read-only unles
 
 | Tool | The question it answers | Built with | Try it |
 |---|---|---|---|
-| **[mcpot](https://github.com/RedaKarrach/mcpot)** | Who is attacking MCP servers, and are mine vulnerable to the same thing? A honeypot whose catches become reviewed rules, and an auditor that runs them on your servers and client configs (SARIF for CI). | Python, MCP, MITRE ATLAS | [walkthrough](https://redakarrach.github.io/mcpot/) |
+| **[mcpot](https://github.com/RedaKarrach/mcpot)** | Who is attacking MCP servers, and are mine vulnerable to the same thing? A honeypot whose catches become reviewed rules, and an auditor that runs them on your servers and client configs (SARIF for CI). | Python, MCP, MITRE ATLAS | [walkthrough](https://redakarrach.github.io/mcpot/)<br><a href="https://github.com/marketplace/actions/mcpot-mcp-config-audit"><img src="https://img.shields.io/badge/marketplace-GitHub%20Action-4a1a23?style=flat-square&labelColor=2a0f14&logo=githubactions&logoColor=d8bb8b" alt="mcpot on the GitHub Marketplace"></a> |
 | **[taintline](https://github.com/RedaKarrach/taintline)** | My AI agent read a page that was lying to it: what did it do, and what secrets left? Taint tracking over agent traces, plus a runtime guard that blocks the call. | Python | [walkthrough](https://redakarrach.github.io/taintline/) |
 
 **Endpoint and recon**
