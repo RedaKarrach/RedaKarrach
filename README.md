@@ -1,101 +1,126 @@
-<p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Mohamed Reda Karrach. Detection engineering, cloud security, pentesting. A terminal on the left: whoami prints reda; I build open-source tools; what I do: pentest web apps and cloud setups, write and test detection rules, automate incident response. On the right a dotted globe with arcs from Casablanca to cities around the world.">
-</p>
+<picture>
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/RedaKarrach/RedaKarrach/main/assets/hero-phone.svg">
+  <img src="assets/hero.svg" width="100%" alt="Mohamed Reda Karrach. Cloud security, pentest, detection. I build open-source security tools across offense, cloud and detection, and prove them in my own lab. Beside it, a map of my AWS lab: an intruder, from Kali and with a leaked IAM key, reaches the AWS account (EC2, S3, CloudTrail, IAM). CloudTrail feeds my Wazuh rules, and the keys are disabled.">
+</picture>
 
 <p align="center">
-  <a href="https://redakarrach.github.io"><img src="https://img.shields.io/badge/portfolio-redakarrach.github.io-4a1a23?style=flat-square&labelColor=2a0f14&logo=githubpages&logoColor=d8bb8b" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/reda-karrach-a2a52730b"><img src="https://img.shields.io/badge/linkedin-Reda%20Karrach-4a1a23?style=flat-square&labelColor=2a0f14&logo=linkedin&logoColor=d8bb8b" alt="LinkedIn"></a>
-  <a href="mailto:redanb136@gmail.com"><img src="https://img.shields.io/badge/email-redanb136%40gmail.com-4a1a23?style=flat-square&labelColor=2a0f14&logo=gmail&logoColor=d8bb8b" alt="Email"></a>
+  <a href="https://redakarrach.github.io/en/"><b>Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="https://redakarrach.github.io/cv/Karrach_CV.pdf"><b>CV (PDF)</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/reda-karrach-a2a52730b"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="mailto:redanb136@gmail.com"><b>redanb136@gmail.com</b></a>
 </p>
 
-<p align="center">
-  <img src="assets/terminal.svg" width="100%" alt="Terminal session on a loop: a neofetch-style profile, a replay of the SOC lab chain where an Atomic Red Team cron persistence test (T1053.003) raises a Wazuh alert, fires a Shuffle playbook and opens TheHive case #3, a loot scan of a planted demo home folder graded F, and contact details.">
-</p>
+I'm a 5th-year cybersecurity engineering student at EMSI Casablanca. I came to security from web development, so I learn an attack by building something around it: a tool that finds the exposure, a rule that catches it, or a lab that proves the whole chain works.
 
-I'm a 5th-year cybersecurity and network engineering student at EMSI Casablanca. I came to security from web development, so I learn an attack by building something around it: a tool that finds the exposure, a rule that catches it, or a lab that proves the whole chain works.
+**Next:** Cloud SecOps intern (final-year project) at Chari, Casablanca, from 1 February 2027.
 
-I'm looking for a **4 to 6 month PFE internship from early 2027** in penetration testing, cloud security or DevSecOps, in Casablanca or remote.
+## What you can check
 
-## Tools
+- **Oracle Cloud Infrastructure 2026 Certified Security Professional.** [Verify the certificate](https://catalog-education.oracle.com/ords/certview/sharebadge_m?id=8D86367A9B5D8DE228E6568C5729C84EE4A912F7A26AD05D12FCCDF4EDC096AE).
+- **Four of my tools are published as actions on the GitHub Marketplace:** [TrailHound](https://github.com/marketplace/actions/trailhound-cloudtrail-investigation), [detforge](https://github.com/marketplace/actions/detforge-sigma-rule-tests), [mcpot](https://github.com/marketplace/actions/mcpot-mcp-config-audit) and [taintline](https://github.com/marketplace/actions/taintline-ai-agent-trace-audit).
+- **29 MITRE ATT&CK techniques detected across my projects:** 13 validated in the lab, 12 tested in CI, 4 on sample events only. The [matrix](#what-my-detections-cover) is below, and every cell leads to its evidence on the portfolio.
+- **TrailHound:** 119 tests and 98% line coverage, at the last local run recorded in its README.
 
-Small command-line tools. Each one answers a single question, is read-only unless told otherwise, and ships with tests and a walkthrough.
+## Selected work
 
-<p align="center">
-  <a href="https://github.com/RedaKarrach/loot"><img src="assets/card-loot.svg" width="32%" alt="loot: what would an infostealer take from your laptop? Graded, masked, one fix per finding."></a>
-  <a href="https://github.com/RedaKarrach/keyleak"><img src="assets/card-keyleak.svg" width="32%" alt="keyleak: leaked AWS key incident response from CloudTrail, including every user and key the attacker created."></a>
-  <a href="https://github.com/RedaKarrach/detforge"><img src="assets/card-detforge.svg" width="32%" alt="detforge: Sigma rules tested on true-positive, near-miss and baseline events in CI, converted to Splunk and Elastic."></a>
-</p>
+Four projects, filed like cases: the attack on one side, what I built on the other. Each picture opens the full case file, with the evidence and the limits.
 
-**Cloud incident response**
+<a href="https://redakarrach.github.io/en/work/skyloop/">
+  <picture>
+    <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/RedaKarrach/RedaKarrach/main/assets/case-skyloop-phone.svg">
+    <img src="assets/case-skyloop.svg" width="100%" alt="SkyLoop. Cloud purple team on AWS, team of two. Attack: my teammate, by hand, from Kali: a pentest of the web app and a leaked IAM key scenario. Defense: me: the app, the AWS infrastructure in Terraform, the Wazuh SOC, the detection, the automatic response and two advisory AI agents. Built with AWS, Terraform, Wazuh, EventBridge, Lambda and the Claude API.">
+  </picture>
+</a>
 
-| Tool | The question it answers | Built with | Try it |
-|---|---|---|---|
-| **[keyleak](https://github.com/RedaKarrach/keyleak)** | My AWS key leaked on GitHub: what did the attacker do, and what is still running and billing? Follows every user and key the attacker created. | Python, AWS CloudTrail | [walkthrough](https://redakarrach.github.io/keyleak/) |
-| **[TrailHound](https://github.com/RedaKarrach/trailhound)** | From one leaked key ID to the full blast radius: timeline, attack graph, ATT&CK-mapped findings and a revoke list, in one HTML report (plus STIX 2.1). | Python, DuckDB, Sigma, boto3 | [live demo](https://redakarrach.github.io/trailhound/)<br><a href="https://github.com/marketplace/actions/trailhound-cloudtrail-investigation"><img src="https://img.shields.io/badge/marketplace-GitHub%20Action-4a1a23?style=flat-square&labelColor=2a0f14&logo=githubactions&logoColor=d8bb8b" alt="TrailHound on the GitHub Marketplace"></a> |
+[Case file](https://redakarrach.github.io/en/work/skyloop/) · [skyloop](https://github.com/RedaKarrach/skyloop) · [packetnest](https://github.com/RedaKarrach/packetnest), the target app
 
-**Detection engineering**
+<a href="https://redakarrach.github.io/en/work/keyleak-trailhound/">
+  <picture>
+    <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/RedaKarrach/RedaKarrach/main/assets/case-keyleak-trailhound-phone.svg">
+    <img src="assets/case-keyleak-trailhound.svg" width="100%" alt="keyleak and TrailHound. Response to a leaked AWS key, in two tools. The attacker: with a working key, they make themselves another one: a new user, a second key, an assumed role. Deleting the leaked key is not enough. The two tools: keyleak follows every identity created and switches the key off. TrailHound flags the activity with 36 rules mapped to ATT&CK and lists everything to revoke. Built with Python, AWS CloudTrail, DuckDB, Sigma and GitHub Actions.">
+  </picture>
+</a>
 
-| Tool | The question it answers | Built with | Try it |
-|---|---|---|---|
-| **[DetForge](https://github.com/RedaKarrach/detforge)** | Does my Sigma rule still fire on its attack, and did my last edit make it match benign traffic? Unit tests and CI for detection rules, converted to Splunk and Elastic. | Python, pySigma, SQLite, GitHub Actions | [rule lab](https://redakarrach.github.io/detforge/)<br><a href="https://github.com/marketplace/actions/detforge-sigma-rule-tests"><img src="https://img.shields.io/badge/marketplace-GitHub%20Action-4a1a23?style=flat-square&labelColor=2a0f14&logo=githubactions&logoColor=d8bb8b" alt="DetForge on the GitHub Marketplace"></a> |
+[Case file](https://redakarrach.github.io/en/work/keyleak-trailhound/) · [keyleak](https://github.com/RedaKarrach/keyleak) ([walkthrough](https://redakarrach.github.io/keyleak/)) · [trailhound](https://github.com/RedaKarrach/trailhound) ([live demo](https://redakarrach.github.io/trailhound/))
 
-**AI agent security**
+<a href="https://redakarrach.github.io/en/work/redbench/">
+  <picture>
+    <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/RedaKarrach/RedaKarrach/main/assets/case-redbench-phone.svg">
+    <img src="assets/case-redbench.svg" width="100%" alt="RedBench. Prompt-injection test bench for LLM apps, built with a teammate. Attacks: direct injection, injection hidden in a document, data leaks and unauthorised tool calls, against a fictional banking assistant on a local model. Defenses: five layers: hardened prompt, marking of third-party text, input filter, document filter, output guard. Result, with its limits: on llama3.2:3b, attack success falls from 53.3% to 0% with every defense. A bypass set still gets 12.5% through, and 1 of 8 legitimate requests is wrongly refused. Built with Python, Ollama, Streamlit and the OWASP LLM Top 10.">
+  </picture>
+</a>
 
-| Tool | The question it answers | Built with | Try it |
-|---|---|---|---|
-| **[mcpot](https://github.com/RedaKarrach/mcpot)** | Who is attacking MCP servers, and are mine vulnerable to the same thing? A honeypot whose catches become reviewed rules, and an auditor that runs them on your servers and client configs (SARIF for CI). | Python, MCP, MITRE ATLAS | [walkthrough](https://redakarrach.github.io/mcpot/)<br><a href="https://github.com/marketplace/actions/mcpot-mcp-config-audit"><img src="https://img.shields.io/badge/marketplace-GitHub%20Action-4a1a23?style=flat-square&labelColor=2a0f14&logo=githubactions&logoColor=d8bb8b" alt="mcpot on the GitHub Marketplace"></a> |
-| **[taintline](https://github.com/RedaKarrach/taintline)** | My AI agent read a page that was lying to it: what did it do, and what secrets left? Taint tracking over agent traces, plus a runtime guard that blocks the call. | Python | [walkthrough](https://redakarrach.github.io/taintline/)<br><a href="https://github.com/marketplace/actions/taintline-ai-agent-trace-audit"><img src="https://img.shields.io/badge/marketplace-GitHub%20Action-4a1a23?style=flat-square&labelColor=2a0f14&logo=githubactions&logoColor=d8bb8b" alt="taintline on the GitHub Marketplace"></a> |
+[Case file](https://redakarrach.github.io/en/work/redbench/) · [redbench](https://github.com/RedaKarrach/redbench) ([walkthrough](https://redakarrach.github.io/redbench/))
 
-**Endpoint and recon**
+<a href="https://redakarrach.github.io/en/work/mcpot/">
+  <picture>
+    <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/RedaKarrach/RedaKarrach/main/assets/case-mcpot-phone.svg">
+    <img src="assets/case-mcpot.svg" width="100%" alt="mcpot. MCP honeypot and MCP server audit. The trap: a fake MCP server and a fake portal. Each visitor is labelled scanner, AI agent, MCP client or human, and each request is mapped to MITRE ATLAS and ATT&CK. The audit: the same rules check your MCP servers and client configs: plaintext secrets, unpinned packages, plain HTTP, whole-disk access. Built with Python, MCP, MITRE ATLAS and GitHub Actions.">
+  </picture>
+</a>
 
-| Tool | The question it answers | Built with | Try it |
-|---|---|---|---|
-| **[loot](https://github.com/RedaKarrach/loot)** | What would an infostealer take from my laptop? Checks the same places a stealer does, grades the result, one fix per finding. | Python | [walkthrough](https://redakarrach.github.io/loot/) |
-| **[footprint](https://github.com/RedaKarrach/footprint)** | What can a stranger find out from a name, a phone number, a domain or a company? Passive OSINT on one screen, with sources and confidence. | Python | [walkthrough](https://redakarrach.github.io/footprint/) |
+[Case file](https://redakarrach.github.io/en/work/mcpot/) · [mcpot](https://github.com/RedaKarrach/mcpot) ([walkthrough](https://redakarrach.github.io/mcpot/))
 
-## Projects and labs
+## Everything else
+
+The rest of my public work, by area. The tools are small and answer one question each; the labs can be run again from their README.
 
 **AI security**
 
-| Project | What it is | Built with |
-|---|---|---|
-| **[RedBench](https://github.com/RedaKarrach/redbench)** | Can your chatbot be talked into paying an invoice? 56 prompt-injection, data-leak and excessive-agency attacks against a fake banking assistant on local models, with and without layered defenses, a per-layer ablation and adaptive attacks. Built with a teammate. [Walkthrough](https://redakarrach.github.io/redbench/) | Python, Ollama, Streamlit, OWASP LLM Top 10 |
-| **[soc-llm-bench](https://github.com/RedaKarrach/soc-llm-bench)** | Which small open LLM can a SOC host itself, and for which job? Benchmarks alert triage, ATT&CK mapping, IOC extraction and CVE hallucination, then recommends the smallest model that passes the SOC's policy. | Python, Hugging Face, Ollama |
+| Project | What it does |
+|---|---|
+| **[taintline](https://github.com/RedaKarrach/taintline)** | My AI agent read a page that was lying to it: what did it do, and which secrets left? Taint tracking over agent traces, plus a runtime guard that blocks the call. [Walkthrough](https://redakarrach.github.io/taintline/)<br><i>Python</i> |
+| **[triagebot](https://github.com/RedaKarrach/triagebot)** | A SOC triage assistant built from three ML models and an LLM, attacked with harmless canary prompt injections and hardened with eight defense layers, each measured on its own. On its mock LLM backend, delivered canaries go from 18 of 18 to 0 of 18.<br><i>Python, scikit-learn, PyTorch</i> |
+| **[promptwall](https://github.com/RedaKarrach/promptwall)** | Attacks an LLM e-mail agent with prompt injection, hardens it one layer at a time and measures the attack success rate after each layer. Then trains an LLM firewall and attacks that too. [Demo](https://redakarrach.github.io/promptwall/)<br><i>Python, scikit-learn</i> |
+| **[soc&#8209;llm&#8209;bench](https://github.com/RedaKarrach/soc-llm-bench)** | Which small open LLM can a SOC host itself, and for which job? Benchmarks alert triage, ATT&CK mapping, IOC extraction and CVE hallucination.<br><i>Python, Hugging Face, Ollama</i> |
 
-**SOC and detection**
+**Detection and SOC**
 
-| Project | What it is | Built with |
-|---|---|---|
-| **[Distributed SOC lab](https://github.com/RedaKarrach/distributed-soc-lab)** | A two-host SOC where an Atomic Red Team cron persistence test goes from the endpoint to a classified TheHive case without anyone touching it. | Wazuh, Shuffle, TheHive, Cortex, Atomic Red Team |
-| **[ReconTool](https://github.com/RedaKarrach/NetworkReconnaissanceTool)** | Real-time network intrusion detection: Scapy agents catch port sweeps, SYN floods and ARP spoofing, mapped to ATT&CK and streamed to a live dashboard. | Python, Scapy, Django Channels, React |
-| **[URLPhishingDetector](https://github.com/RedaKarrach/URLPhishingDetector)** | Explainable phishing URL and `.eml` triage: a decision tree trained on 88,647 URLs plus analyst rules for typosquatting, homoglyphs and brand abuse. [Live demo](https://redakarrach.github.io/URLPhishingDetector/) | Python, scikit-learn |
-| **[flowmap](https://github.com/RedaKarrach/AI-For-Packet-Classification)** | Sorts network connections without being told which are attacks (PCA + K-Means on UNSW-NB15), then shows honestly where that breaks: 89% sorted right, but 3 real alerts out of 100 on a realistic network. [Live demo](https://redakarrach.github.io/AI-For-Packet-Classification/) | Python, scikit-learn |
+| Project | What it does |
+|---|---|
+| **[detforge](https://github.com/RedaKarrach/detforge)** | Does my Sigma rule still fire on its attack, and did my last edit make it match benign traffic? Unit tests and CI for detection rules, converted to Splunk and Elastic. [Rule lab](https://redakarrach.github.io/detforge/)<br><i>Python, pySigma, SQLite, GitHub Actions</i> |
+| **[Distributed&nbsp;SOC&nbsp;lab](https://github.com/RedaKarrach/distributed-soc-lab)** | A two-host SOC where an Atomic Red Team cron persistence test goes from the endpoint to a classified TheHive case without anyone touching it.<br><i>Wazuh, Shuffle, TheHive, Cortex, Atomic Red Team</i> |
+| **[ReconTool](https://github.com/RedaKarrach/NetworkReconnaissanceTool)** | Network intrusion detection for the lab: Scapy agents catch port sweeps, SYN floods and ARP spoofing, mapped to ATT&CK and streamed to a live dashboard.<br><i>Python, Scapy, Django Channels, React</i> |
+| **[URLPhishingDetector](https://github.com/RedaKarrach/URLPhishingDetector)** | Explainable triage of phishing URLs and `.eml` files: a decision tree trained on 88,647 URLs, plus analyst rules for typosquatting, homoglyphs and brand abuse. [Live demo](https://redakarrach.github.io/URLPhishingDetector/)<br><i>Python, scikit-learn</i> |
+| **[flowmap](https://github.com/RedaKarrach/AI-For-Packet-Classification)** | Sorts network connections without labels, then shows where that breaks: 89% sorted right, but 3 real alerts out of 100 on a realistic network. [Live demo](https://redakarrach.github.io/AI-For-Packet-Classification/)<br><i>Python, scikit-learn</i> |
 
-**Cloud purple team** · *in progress*
+**Offense and recon**
 
-| Project | What it is | Built with |
-|---|---|---|
-| **[SkyLoop](https://github.com/RedaKarrach/skyloop)** | Purple-team project on AWS with a teammate: we deploy our own SaaS, attack it, and detect and respond with Wazuh and playbooks. Three AI agents triage and correlate each alert (advisory only), and an orchestrator replays an allowlist of our own techniques. | AWS, Wazuh, Claude API |
-| **[PacketNest](https://github.com/RedaKarrach/packetnest)** | The target app for SkyLoop: a small multi-tenant SaaS for PCAP analysis, with per-organisation isolation, deployed on AWS. | Django, Scapy, AWS, Docker |
+| Project | What it does |
+|---|---|
+| **[loot](https://github.com/RedaKarrach/loot)** | What would an infostealer take from my laptop? Checks the same places a stealer does, grades the result and gives one fix per finding. [Walkthrough](https://redakarrach.github.io/loot/)<br><i>Python</i> |
+| **[footprint](https://github.com/RedaKarrach/footprint)** | What can a stranger find out from a name, a phone number, a domain or a company? Passive OSINT on one screen, with sources and confidence. [Walkthrough](https://redakarrach.github.io/footprint/)<br><i>Python</i> |
+| **[redbounty](https://github.com/RedaKarrach/redbounty)** | Recon for authorized bug bounty: every host is checked against the program's scope before any tool is pointed at it. It finds and ranks; it does not exploit. [Site](https://redakarrach.github.io/redbounty/)<br><i>Python, subfinder, httpx, katana, gau, nuclei</i> |
+| **[Padding&nbsp;oracle&nbsp;lab](https://github.com/RedaKarrach/cryptanalyse-padding-oracle)** | A runnable lab: break AES-CBC with a padding oracle to forge an admin session without the key, then watch the same attack fail under AES-256-GCM. Everything runs on `127.0.0.1`.<br><i>Python, Flask</i> |
 
-Also: a web penetration test with documented SQLi and XSS findings, and the SOC team of **Exercice KASBAH** (EMSI × CyberSup), a three-day ransomware crisis simulation.
+## What my detections cover
 
-<p align="center">
-  <img src="assets/attack-coverage.svg" width="100%" alt="MITRE ATT&CK coverage of my detections: 18 techniques. detforge Sigma rules cover T1059.001, T1569.002, T1053.005, T1547.001, T1548.002, T1070.001, T1218.010, T1003.001, T1069.002, T1087.002, T1021.002 and T1490. The SOC lab validated T1053.003, T1543.002 and T1003. ReconTool detects T1046, T1557 and T1498.">
-</p>
+Each cell is a MITRE ATT&CK technique one of my projects detects. The colour says how it was checked, and on the portfolio each cell opens the rule and its evidence.
 
-## Experience
+<a href="https://redakarrach.github.io/en/#coverage">
+  <picture>
+    <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/RedaKarrach/RedaKarrach/main/assets/coverage-phone.svg">
+    <img src="assets/coverage.svg" width="100%" alt="MITRE ATT&CK techniques my projects detect: 29. Validated in the lab: 13. Tested in CI: 12. Sample events only: 4. Initial Access: T1190, T1078.004. Execution: T1059, T1053.003, T1059.001, T1569.002, T1053.005. Persistence: T1098.001, T1053.003, T1543.002, T1053.005, T1547.001. Privilege Escalation: T1548, T1053.003, T1543.002, T1053.005, T1547.001, T1548.002. Defense Evasion: T1562.008, T1548.002, T1070.001, T1218.010. Credential Access: T1552.005, T1555.006, T1110.001, T1003, T1557, T1003.001. Discovery: T1580, T1087.004, T1046, T1069.002, T1087.002. Lateral Movement: T1021.002. Collection: T1557. Impact: T1498, T1490.">
+  </picture>
+</a>
 
-**Application security intern** · built a deliberately vulnerable Django REST application, then broke it and fixed it. Reproduced SQL injection, XSS and broken access control in Burp Suite with proofs of concept, and shipped the fixes: parameterised queries, RBAC, output escaping and a Content Security Policy. Also CVE monitoring on Django and first steps in DevSecOps.
+## Path
 
-## Stack
+- **2027 · Cloud SecOps intern, final-year project (incoming).** Chari, Casablanca, from 1 February 2027.
+- **2025 · Application security intern, web pentest.** Circet, Casablanca. Tested a Django REST API against the OWASP Top 10 with Burp Suite and SQLMap: SQL injection, XSS and broken access control identified and exploited. Fixes deployed: parameterised queries, RBAC, Content Security Policy. Reports with CVSS scoring, and CVE monitoring of the Django components.
+- **2022 – 2027 · Engineering degree, Cybersecurity and Network Infrastructure.** EMSI Casablanca, currently in 5th year.
+- **Also.** Bug bounty on YesWeHack, TryHackMe SOC Level 1 (in progress), and the SOC team of Exercice KASBAH, a three-day ransomware crisis simulation.
 
-**Offense** · Burp Suite, Nmap, Hydra, Kali Linux, OWASP Top 10, bug bounty on YesWeHack<br>
-**Cloud** · AWS (IAM, CloudTrail), Oracle Cloud, Docker, GitHub Actions<br>
-**AI security** · LLM red teaming (prompt injection, jailbreaks), MCP security, Ollama, multi-agent alert triage with the Claude API<br>
-**Defense** · Wazuh, Shuffle, TheHive, Cortex, Sigma, MITRE ATT&CK, Atomic Red Team, Wireshark, Zabbix<br>
-**Code** · Python, Django, TypeScript, JavaScript, React, Next.js, Node, C, C++, Java, Solidity<br>
-**Network** · TCP/IP, GNS3, Linux<br>
-**Studying now** · digital forensics, cloud security, GRC (ISO 27001, NIST CSF), cryptanalysis
+## What I work with
 
-<sub>Every offensive tool in these repositories is built and used in isolated lab networks only.</sub>
+<table>
+  <tr><td><b>Offense</b></td><td>Burp Suite, SQLMap, Nmap, Hydra, Kali Linux, OWASP Top 10, subfinder, httpx, nuclei</td></tr>
+  <tr><td><b>Cloud</b></td><td>AWS (IAM, CloudTrail, EC2, S3, EventBridge, Lambda), Terraform, Oracle Cloud Infrastructure, Docker, GitHub Actions</td></tr>
+  <tr><td><b>Detection and response</b></td><td>Wazuh, Sigma, Shuffle, TheHive, Cortex, MITRE ATT&CK, Atomic Red Team, Wireshark, Zabbix</td></tr>
+  <tr><td><b>AI security</b></td><td>Prompt-injection testing, OWASP LLM Top 10, MITRE ATLAS, MCP security, Ollama, Hugging Face, the Claude API</td></tr>
+  <tr><td><b>Code</b></td><td>Python, Django, TypeScript, JavaScript, React, Next.js, Astro, Node, C, C++, Java, Solidity</td></tr>
+  <tr><td><b>Network</b></td><td>TCP/IP, Scapy, GNS3, Linux</td></tr>
+  <tr><td><b>Studying now</b></td><td>Digital forensics, GRC (ISO 27001, NIST CSF), cryptanalysis</td></tr>
+</table>
+
+Every offensive tool in these repositories is built and used in isolated lab networks only. Logos belong to their owners and are shown only to name the tools used. KALI LINUX is a trademark of OffSec.
