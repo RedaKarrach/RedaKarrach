@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="keyleak logo: a cracked key leaking green drops into a cloud">
+<defs>
+<radialGradient id="bg" cx="50%" cy="40%" r="75%"><stop offset="0" stop-color="#0a2a1a"/><stop offset="1" stop-color="#030a06"/></radialGradient>
+<filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="soft" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="haze" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="24"/></filter>
+<clipPath id="tile"><rect x="6" y="6" width="500" height="500" rx="112"/></clipPath>
+<linearGradient id="metal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef4f0"/><stop offset="0.5" stop-color="#a9b8ae"/><stop offset="1" stop-color="#5d6d63"/></linearGradient>
+</defs>
+<rect x="6" y="6" width="500" height="500" rx="112" fill="url(#bg)" stroke="#14402a" stroke-width="2"/>
+<g clip-path="url(#tile)">
+
+<ellipse cx="256" cy="420" rx="170" ry="60" fill="#3dff8f" opacity=".14" filter="url(#haze)"/>
+<!-- the cloud it leaks into -->
+<path d="M150,456 C114,456 96,430 104,404 C112,380 138,370 158,376 C166,346 196,330 226,336 C244,310 290,304 314,330 C340,322 372,338 376,366 C404,366 424,388 416,414 C410,440 388,456 362,456 Z"
+      fill="#0b2e1c" stroke="#3dff8f" stroke-width="7" stroke-linejoin="round" filter="url(#soft)"/>
+<path d="M156,432 C200,420 240,440 288,428 C320,420 346,432 374,428" fill="none" stroke="#3dff8f" stroke-width="6" stroke-linecap="round" opacity=".6"/>
+<!-- the key -->
+<g transform="rotate(-14 256 200)">
+  <circle cx="148" cy="196" r="64" fill="url(#metal)"/>
+  <circle cx="148" cy="196" r="64" fill="none" stroke="#3dff8f" stroke-width="4" opacity=".5"/>
+  <circle cx="132" cy="196" r="24" fill="#071a10"/>
+  <path d="M206,178 H408 C416,178 420,182 420,190 V204 C420,212 416,216 408,216 H206 Z" fill="url(#metal)"/>
+  <path d="M370,216 V252 H392 V236 H408 V216 Z M330,216 V244 H350 V216 Z" fill="url(#metal)"/>
+  <path d="M212,184 H404" stroke="#ffffff" stroke-width="4" stroke-linecap="round" opacity=".55"/>
+  <!-- crack where it leaks -->
+  <path d="M276,178 L284,192 L276,200 L290,216" fill="none" stroke="#071a10" stroke-width="5" stroke-linejoin="round"/>
+</g>
+<g filter="url(#glow)"><path transform="translate(292,262) scale(1.0)" d="M0,-14 C6,-4 10,2 10,8 C10,14 5,18 0,18 C-5,18 -10,14 -10,8 C-10,2 -6,-4 0,-14 Z" fill="#3dff8f" opacity="1"/><path transform="translate(300,304) scale(0.8)" d="M0,-14 C6,-4 10,2 10,8 C10,14 5,18 0,18 C-5,18 -10,14 -10,8 C-10,2 -6,-4 0,-14 Z" fill="#3dff8f" opacity="0.9"/><path transform="translate(288,340) scale(0.65)" d="M0,-14 C6,-4 10,2 10,8 C10,14 5,18 0,18 C-5,18 -10,14 -10,8 C-10,2 -6,-4 0,-14 Z" fill="#3dff8f" opacity="0.8"/><path transform="translate(298,368) scale(0.5)" d="M0,-14 C6,-4 10,2 10,8 C10,14 5,18 0,18 C-5,18 -10,14 -10,8 C-10,2 -6,-4 0,-14 Z" fill="#3dff8f" opacity="0.7"/></g>
+
+</g>
+</svg>
