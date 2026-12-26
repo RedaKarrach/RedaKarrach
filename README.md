@@ -1,6 +1,6 @@
 <picture>
   <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/RedaKarrach/RedaKarrach/main/assets/hero-phone.svg">
-  <img src="assets/hero.svg" width="100%" alt="Mohamed Reda Karrach. Cloud security, pentest, detection. I build open-source security tools across offense, cloud and detection, and prove them in my own lab. Beside it, a map of my AWS lab: an intruder, from Kali and with a leaked IAM key, reaches the AWS account (EC2, S3, CloudTrail, IAM). CloudTrail feeds my Wazuh rules, and the keys are disabled.">
+  <img src="assets/hero.svg" width="100%" alt="Mohamed Reda Karrach. Cloud security, pentest, detection. I build open-source security tools across offense, cloud and detection, and prove them in my own lab. Beside it, a 3D model of my AWS lab: an intruder, from Kali and with a leaked IAM key, reaches the AWS account (EC2, S3, CloudTrail, IAM). CloudTrail feeds my Wazuh rules, and the keys are disabled.">
 </picture>
 
 <p align="center">
@@ -13,6 +13,19 @@
 I'm a 5th-year cybersecurity engineering student at EMSI Casablanca. I came to security from web development, so I learn an attack by building something around it: a tool that finds the exposure, a rule that catches it, or a lab that proves the whole chain works.
 
 **Next:** Cloud SecOps intern (final-year project) at Chari, Casablanca, from 1 February 2027.
+
+## A leaked AWS key in my lab, step by step
+
+This is SkyLoop, the AWS purple-team lab I built with a teammate: my teammate attacks from Kali, the detection and the automatic response are mine.
+
+<a href="https://redakarrach.github.io/en/work/skyloop/">
+  <picture>
+    <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/RedaKarrach/RedaKarrach/main/assets/replay-phone.svg">
+    <img src="assets/replay.svg" width="100%" alt="The intruder's terminal on Kali, and what the defense did. 1. A leaked cloud key is used for the first time: aws sts get-caller-identity. The key is on a watch list: alert, Wazuh rule 100116, level 10, on CloudTrail, ATT&CK T1078.004. 2. Looks around: aws s3 ls, then the IAM users and roles, then the EC2 instances. A burst of discovery calls: alert, ATT&CK T1580 and T1087.004. 3. Tries to get more rights, a privilege escalation attempt on IAM. Critical alert, ATT&CK T1548. 4. Uses the key again, with the automatic response switched on. EventBridge sees the call and a Lambda sets every key of that user to Inactive. 5. Next call: aws --profile pentest sts get-caller-identity is refused with InvalidClientTokenId. Two advisory AI agents link the alerts into one report for the analyst.">
+  </picture>
+</a>
+
+The automatic response was switched off during the attack rounds so we could observe (steps 1 to 3), then switched on for a separate response round (steps 4 and 5). Account, user and key identifiers are masked. The same replay is on my [portfolio](https://redakarrach.github.io/en/), with the captures.
 
 ## What you can check
 
@@ -112,6 +125,11 @@ Each cell is a MITRE ATT&CK technique one of my projects detects. The colour say
 - **Also.** Bug bounty on YesWeHack, TryHackMe SOC Level 1 (in progress), and the SOC team of Exercice KASBAH, a three-day ransomware crisis simulation.
 
 ## What I work with
+
+<picture>
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/RedaKarrach/RedaKarrach/main/assets/stack-phone.svg">
+  <img src="assets/stack.svg" width="100%" alt="Tools used in my projects. Offense: Kali Linux, Scapy. Detection and response: Wazuh, Shuffle, TheHive, Cortex. AI security: Hugging Face, MCP. Code and data: Python, React, DuckDB, GitHub Actions.">
+</picture>
 
 <table>
   <tr><td><b>Offense</b></td><td>Burp Suite, SQLMap, Nmap, Hydra, Kali Linux, OWASP Top 10, subfinder, httpx, nuclei</td></tr>
