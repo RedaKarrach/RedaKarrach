@@ -10,9 +10,9 @@
   <a href="mailto:redanb136@gmail.com"><b>redanb136@gmail.com</b></a>
 </p>
 
-I'm a 5th-year cybersecurity engineering student at EMSI Casablanca. I came to security from web development, so I learn an attack by building something around it: a tool that finds the exposure, a rule that catches it, or a lab that proves the whole chain works.
+I came to security from web development, so I learn an attack by building something around it: a tool that finds the exposure, a rule that catches it, or a lab that proves the whole chain works.
 
-**Next:** Cloud SecOps intern (final-year project) at Chari, Casablanca, from 1 February 2027.
+
 
 ## What you can check
 
